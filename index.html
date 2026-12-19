@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Employee Attrition Analysis | Divyansh Singh</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f6;
+    color: #263b3a;
+    line-height: 1.7;
+}
+
+header {
+    background: #153d3a;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #d0e5e1;
+}
+
+.container {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #167d78;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
+}
+
+.stat {
+    background: #eaf4f3;
+    padding: 22px;
+    text-align: center;
+    border-radius: 9px;
+}
+
+.stat h3 {
+    color: #167d78;
+    font-size: 27px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.tags span {
+    display: inline-block;
+    background: #eaf4f3;
+    color: #176c66;
+    padding: 7px 13px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    background: #167d78;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 8px 5px 0 0;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #105e5a;
+}
+
+footer {
+    background: #153d3a;
+    color: #d0e5e1;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+    .card {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HR Employee Attrition Analysis</h1>
+    <p>Understanding Employee Attrition Through Data Analytics</p>
+    <p>Python | MySQL | Power BI</p>
+</header>
+
+<div class="container">
+
+<section class="card">
+    <h2>Project Overview</h2>
+    <p>
+        This project analyzes 74,498 employee records across
+        24 attributes using Python, MySQL, and Power BI.
+        The objective is to identify employee attrition trends,
+        understand key contributing factors, and generate
+        meaningful workforce insights through data analysis
+        and interactive visualization.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Project at a Glance</h2>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>74,498</h3>
+            <p>Employee Records</p>
+        </div>
+
+        <div class="stat">
+            <h3>24</h3>
+            <p>Dataset Attributes</p>
+        </div>
+
+        <div class="stat">
+            <h3>6</h3>
+            <p>Power BI KPI Cards</p>
+        </div>
+    </div>
+</section>
+
+<section class="card">
+    <h2>Key Analysis</h2>
+
+    <ul>
+        <li>Loaded, cleaned, and explored employee data using Python and Pandas.</li>
+        <li>Analyzed employee attrition patterns and workforce distribution.</li>
+        <li>Compared attrition across overtime and job satisfaction.</li>
+        <li>Evaluated work-life balance and promotion patterns.</li>
+        <li>Analyzed monthly income and other employee-related factors.</li>
+        <li>Used SQL CTEs and window functions to investigate attrition drivers.</li>
+        <li>Developed an interactive Power BI dashboard for HR reporting.</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>Tools & Technologies</h2>
+
+    <div class="tags">
+        <span>Python</span>
+        <span>Pandas</span>
+        <span>MySQL</span>
+        <span>SQL</span>
+        <span>Power BI</span>
+        <span>Jupyter Notebook</span>
+        <span>Data Cleaning</span>
+        <span>Exploratory Data Analysis</span>
+        <span>Data Visualization</span>
+    </div>
+</section>
+
+<section class="card">
+    <h2>Project Files & Resources</h2>
+
+    <p>Explore the notebooks, SQL queries, dataset, and Power BI dashboard.</p>
+
+    <a class="btn" href="dashboard.pbix">
+        Download Power BI Dashboard
+    </a>
+
+    <a class="btn" href="hr_attrition_cleaned.csv">
+        Download HR Dataset
+    </a>
+
+    <a class="btn" href="01_data_loading.ipynb">
+        Data Loading Notebook
+    </a>
+
+    <a class="btn" href="02_exploratory_data_analysis.ipynb">
+        Exploratory Data Analysis
+    </a>
+
+    <a class="btn" href="03_employee_attrition_prediction.ipynb">
+        Attrition Prediction Notebook
+    </a>
+
+    <a class="btn" href="some%20queries.sql">
+        SQL Queries
+    </a>
+
+    <a class="btn"
+       href="https://github.com/devas7890/HR-Employee-Attrition-Analysis">
+        GitHub Repository
+    </a>
+</section>
+
+</div>
+
+<footer>
+    <p>HR Employee Attrition Analysis</p>
+    <p>Created by Divyansh Singh | Data Analytics Portfolio</p>
+</footer>
+
+</body>
+</html>
